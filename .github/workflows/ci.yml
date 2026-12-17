@@ -95,4 +95,4 @@ jobs:
         run: |
           if [ -n "$API_PID" ]; then
             kill "$API_PID" 2>/dev/null || true
-          fi      - name: Run E2E tests for affected projects
+          fi 
