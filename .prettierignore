@@ -1,0 +1,26 @@
+# Dependencies & lockfiles
+node_modules
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+# Build outputs & caches
+dist
+build
+out-tsc
+.nx
+.angular
+.vite
+tmp
+
+# Test & coverage outputs
+coverage
+playwright-report
+test-results
+
+# IDE & OS files
+.vscode
+.idea
+.DS_Store
+
+# Logs
+*.log

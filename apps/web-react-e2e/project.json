@@ -4,9 +4,7 @@
   "projectType": "application",
   "sourceRoot": "apps/web-react-e2e/src",
   "tags": [],
-  "implicitDependencies": [
-    "web-react"
-  ],
+  "implicitDependencies": ["web-react"],
   "// targets": "to see all targets run: nx show project web-react-e2e --web",
   "targets": {}
 }

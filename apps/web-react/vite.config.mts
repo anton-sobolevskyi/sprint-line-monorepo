@@ -6,11 +6,11 @@ import { nxReadySignal } from '@nx/vite/plugins/nx-ready-signal.plugin';
 export default defineConfig(() => ({
   root: import.meta.dirname,
   cacheDir: '../../node_modules/.vite/apps/web-react',
-  server:{
+  server: {
     port: 4200,
     host: 'localhost',
   },
-  preview:{
+  preview: {
     port: 4300,
     host: 'localhost',
   },
@@ -40,6 +40,6 @@ export default defineConfig(() => ({
     coverage: {
       reportsDirectory: '../../coverage/apps/web-react',
       provider: 'v8' as const,
-    }
+    },
   },
 }));

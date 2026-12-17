@@ -17,6 +17,6 @@ export default defineConfig(() => ({
     coverage: {
       reportsDirectory: '../../coverage/apps/api',
       provider: 'v8' as const,
-    }
+    },
   },
 }));

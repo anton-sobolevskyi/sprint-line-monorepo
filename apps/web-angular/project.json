@@ -8,9 +8,7 @@
   "targets": {
     "build": {
       "executor": "@angular/build:application",
-      "outputs": [
-        "{options.outputPath}"
-      ],
+      "outputs": ["{options.outputPath}"],
       "defaultConfiguration": "production",
       "options": {
         "outputPath": "dist/apps/web-angular",
@@ -22,9 +20,7 @@
             "input": "apps/web-angular/public"
           }
         ],
-        "styles": [
-          "apps/web-angular/src/styles.css"
-        ]
+        "styles": ["apps/web-angular/src/styles.css"]
       },
       "configurations": {
         "production": {
@@ -76,9 +72,7 @@
       "readyWhen": {
         "signal": true
       },
-      "dependsOn": [
-        "build"
-      ],
+      "dependsOn": ["build"],
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "web-angular:build",

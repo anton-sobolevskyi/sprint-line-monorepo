@@ -1,7 +1,5 @@
-import baseConfig from "../../eslint.config.mjs";
+import baseConfig from '../../eslint.config.mjs';
 
-const eslintConfig = [
-    ...baseConfig
-];
+const eslintConfig = [...baseConfig];
 
 export default eslintConfig;
