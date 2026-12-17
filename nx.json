@@ -15,14 +15,12 @@
   "plugins": [
     {
       "plugin": "@nx/eslint/plugin",
-      "include": ["apps/**/*", "libs/**/*"],
       "options": {
         "targetName": "lint"
       }
     },
     {
       "plugin": "@nx/playwright/plugin",
-      "include": ["apps/**/*", "libs/**/*"],
       "options": {
         "targetName": "e2e"
       }
@@ -50,7 +48,6 @@
     },
     {
       "plugin": "@nx/vitest",
-      "include": ["apps/**/*", "libs/**/*"],
       "options": {
         "testTargetName": "test",
         "ciTargetName": "test-ci",
@@ -70,7 +67,6 @@
     },
     {
       "plugin": "@nx/jest/plugin",
-      "include": ["apps/**/*", "libs/**/*"],
       "options": {
         "targetName": "test"
       }
