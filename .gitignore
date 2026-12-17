@@ -9,3 +9,5 @@ __screenshots__/
 vite.config.*.timestamp*
 vitest.config.*.timestamp*
 .vitest
+
+!.env.example
