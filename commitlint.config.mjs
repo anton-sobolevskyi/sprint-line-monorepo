@@ -1,3 +1,7 @@
+import nxScopes from "@commitlint/config-nx-scopes";
+
+const { utils } = nxScopes;
+
 export default {
   extends: ["@commitlint/config-conventional", "@commitlint/config-nx-scopes"],
   parserPreset: {
@@ -19,20 +23,11 @@ export default {
     },
   },
   rules: {
-    // Allow optional global scopes alongside your Nx project names
     "scope-enum": async (ctx) => [
       2,
       "always",
-      [
-        ...(await import("@commitlint/config-nx-scopes")).utils.getProjects(
-          ctx,
-        ),
-        "repo",
-        "deps",
-        "release",
-      ],
+      [...(await utils.getProjects(ctx)), "repo", "deps", "release"],
     ],
-    // Keep subject formatting clean and consistent
     "subject-case": [2, "never", ["start-case", "pascal-case", "upper-case"]],
     "header-max-length": [2, "always", 100],
   },
