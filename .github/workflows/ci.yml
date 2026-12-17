@@ -81,5 +81,18 @@ jobs:
             echo "NX_HEAD=HEAD" >> "$GITHUB_ENV"
           fi
 
+      - name: Start API server for E2E tests
+        run: |
+          pnpm exec nx serve api --port=3000 &
+          API_PID=$!
+          echo "API_PID=$API_PID" >> "$GITHUB_ENV"
+
       - name: Run E2E tests for affected projects
         run: pnpm exec nx affected -t e2e
+
+      - name: Stop API server
+        if: always()
+        run: |
+          if [ -n "$API_PID" ]; then
+            kill "$API_PID" 2>/dev/null || true
+          fi      - name: Run E2E tests for affected projects
